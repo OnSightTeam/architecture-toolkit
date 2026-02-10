@@ -1,3 +1,9 @@
+---
+name: get-refactoring-plan
+description: Get Refactoring Plan
+user-invocable: true
+---
+
 # Get Refactoring Plan
 
 Generate step-by-step refactoring plans with detailed instructions and code examples.

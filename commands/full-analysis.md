@@ -1,3 +1,9 @@
+---
+name: full-analysis
+description: Full Architecture Analysis
+user-invocable: true
+---
+
 # Full Architecture Analysis
 
 Run comprehensive analysis using all agents for complete architecture validation.

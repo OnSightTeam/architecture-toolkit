@@ -1,3 +1,9 @@
+---
+name: suggest-patterns
+description: Suggest Design Patterns
+user-invocable: true
+---
+
 # Suggest Design Patterns
 
 Recommend appropriate Gang of Four design patterns based on code structure.

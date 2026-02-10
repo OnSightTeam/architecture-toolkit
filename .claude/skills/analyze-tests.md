@@ -1,3 +1,9 @@
+---
+name: analyze-tests
+description: Execute Testing analysis via CLI
+user-invocable: false
+---
+
 # Analyze Testing Strategy
 
 Review test quality, F.I.R.S.T principles, and test independence.

@@ -1,3 +1,9 @@
+---
+name: review-arch
+description: Execute Architecture review via CLI
+user-invocable: false
+---
+
 # Review Architecture
 
 Run Clean Architecture validation on specified files.

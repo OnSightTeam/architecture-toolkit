@@ -1,3 +1,9 @@
+---
+name: README
+description: Architecture Toolkit Commands
+user-invocable: false
+---
+
 # Architecture Toolkit Commands
 
 Slash commands for the Architecture Toolkit plugin. These commands provide quick access to architecture validation, code quality analysis, and refactoring guidance.

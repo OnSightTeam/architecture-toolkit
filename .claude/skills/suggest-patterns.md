@@ -1,3 +1,9 @@
+---
+name: suggest-patterns
+description: Execute Pattern advisor via CLI
+user-invocable: false
+---
+
 # Suggest Design Patterns
 
 Analyze code and recommend appropriate design patterns.
