@@ -1,3 +1,9 @@
+---
+name: validate-solid
+description: Validate SOLID Principles
+user-invocable: true
+---
+
 # Validate SOLID Principles
 
 Run comprehensive SOLID principles validation on the specified files or current project.

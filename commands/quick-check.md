@@ -1,3 +1,9 @@
+---
+name: quick-check
+description: Quick Architecture Check
+user-invocable: true
+---
+
 # Quick Architecture Check
 
 Run fast validation focusing only on critical and high-severity issues.

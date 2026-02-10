@@ -1,3 +1,9 @@
+---
+name: check-clean-code
+description: Execute Clean Code analysis via CLI
+user-invocable: false
+---
+
 # Analyze Clean Code
 
 Run Clean Code analysis on specified files.

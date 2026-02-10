@@ -1,3 +1,9 @@
+---
+name: review-arch
+description: Review Clean Architecture
+user-invocable: true
+---
+
 # Review Clean Architecture
 
 Validate Clean Architecture principles and layer boundaries in your codebase.

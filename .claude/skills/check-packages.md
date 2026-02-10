@@ -1,3 +1,9 @@
+---
+name: check-packages
+description: Execute Package Design analysis via CLI
+user-invocable: false
+---
+
 # Analyze Package Design
 
 Validate package cohesion, coupling, and stability metrics.

@@ -1,3 +1,9 @@
+---
+name: get-refactoring-plan
+description: Execute Refactoring guide via CLI
+user-invocable: false
+---
+
 # Get Refactoring Guide
 
 Get step-by-step refactoring plans for code improvements.

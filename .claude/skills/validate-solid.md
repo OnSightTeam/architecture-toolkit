@@ -1,3 +1,9 @@
+---
+name: validate-solid
+description: Execute SOLID validation via CLI
+user-invocable: false
+---
+
 # Validate SOLID Principles
 
 Run SOLID principle validation on specified files.

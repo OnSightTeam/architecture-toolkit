@@ -1,3 +1,9 @@
+---
+name: check-clean-code
+description: Check Clean Code Quality
+user-invocable: true
+---
+
 # Check Clean Code Quality
 
 Analyze code quality using Clean Code principles and identify code smells.

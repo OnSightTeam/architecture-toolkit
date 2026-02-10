@@ -1,3 +1,9 @@
+---
+name: analyze-tests
+description: Analyze Testing Strategy
+user-invocable: true
+---
+
 # Analyze Testing Strategy
 
 Review test quality, F.I.R.S.T principles, and test independence.

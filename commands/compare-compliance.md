@@ -1,3 +1,9 @@
+---
+name: compare-compliance
+description: Compare Architecture Compliance
+user-invocable: true
+---
+
 # Compare Architecture Compliance
 
 Compare architecture compliance scores before and after changes.

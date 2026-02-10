@@ -1,3 +1,9 @@
+---
+name: check-packages
+description: Check Package Design
+user-invocable: true
+---
+
 # Check Package Design
 
 Validate package structure using cohesion and coupling principles.

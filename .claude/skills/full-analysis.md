@@ -1,3 +1,9 @@
+---
+name: full-analysis
+description: Execute comprehensive analysis via CLI
+user-invocable: false
+---
+
 # Comprehensive Architecture Analysis
 
 Run all toolkit agents for complete code analysis.
